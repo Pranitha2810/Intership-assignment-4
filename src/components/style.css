@@ -1,0 +1,69 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+    display : flex;
+    justify-content : space-around;
+    background-color : rgb(33, 33, 33);
+    width : 100%;
+    padding : 30px 0;
+}
+header h1 {
+    color : white;
+}
+header div {
+    display : flex;
+    justify-content : space-between;
+    gap : 20px;
+    align-items : center;
+}
+header div a{
+    text-decoration : none;
+    color : violet;
+}
+.active {
+    color : rgb(31, 65, 212)
+}
+
+.character-card{
+    padding : 20px;
+    border : solid black;
+    width : 350px;
+    box-shadow: 5px 5px 3px grey;
+    border-radius : 5px;
+    cursor : pointer;
+}
+.character-card img {
+    margin-bottom : 10px;
+}
+.character-card p{
+    font-weight : bolder;
+    margin-left :100px;
+    color:rgb(91, 91, 212);
+}
+.location-card {
+    border : 2px solid black;
+    width : 400px;
+    padding : 20px;
+    font-family:arial;
+    box-shadow : 5px 5px 3px grey;
+    background-color:rgb(239, 232, 232);
+    color : rgb(68, 68, 139);  
+}
+.episode-card{
+    border : 2px solid black;
+    width : 400px;
+    padding : 20px;
+    font-family:arial;
+    box-shadow : 5px 5px 3px grey;
+    background-color:rgb(239, 232, 232);
+    color : rgb(68, 68, 139);  
+}
+footer {
+    background-color : rgb(33, 33, 33);
+    color:white;
+    padding :15px;
+    
+}
